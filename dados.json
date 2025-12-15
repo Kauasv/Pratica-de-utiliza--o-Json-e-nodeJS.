@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "nome": "Camisa",
+    "preco": 29.99,
+    "quantidade": 10,
+    "categoria": "Vestuario"
+  },
+  {
+    "id": 2,
+    "nome": "meia",
+    "preco": 22.99,
+    "quantidade": 10,
+    "categoria": "Vestuario"
+  },
+  {
+    "id": 3,
+    "nome": "calça Jeans",
+    "preco": 78.99,
+    "quantidade": 10,
+    "categoria": "Vestuario"
+  },
+  {
+    "id": 4,
+    "nome": "Caneta",
+    "preco": 2.99,
+    "quantidade": 1,
+    "categoria": "objeto"
+  },
+  {
+    "id": 5,
+    "nome": "Caneta",
+    "preco": 29.99,
+    "quantidade": 50,
+    "categoria": "eletronico"
+  }
+]
